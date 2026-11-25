@@ -1,1 +1,1 @@
-# JavaScript-basics-week-1
+# JavaScript code
